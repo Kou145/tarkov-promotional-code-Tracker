@@ -3,35 +3,35 @@
     {
       "name": "Nikita公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "タルコフ公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "BSG公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "Arena公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公式Telegram",
       "status": "一部取得・72時間分の範囲未確認",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
       "last_success": "2026-12-26T14:59:57.045667+00:00",
       "fetched_posts": 28,
@@ -45,9 +45,9 @@
     {
       "name": "公式Telegram ロシア語",
       "status": "取得成功",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
-      "last_success": "2026-12-26T15:46:02.287544+00:00",
+      "last_success": "2026-12-26T16:01:22.981554+00:00",
       "fetched_posts": 22,
       "coverage_from": "2026-12-23T14:00:01+00:00",
       "coverage_to": "2026-12-26T15:08:46+00:00",
@@ -59,9 +59,9 @@
     {
       "name": "Arena公式Telegram",
       "status": "取得成功",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
-      "last_success": "2026-12-26T15:46:02.287544+00:00",
+      "last_success": "2026-12-26T16:01:22.981554+00:00",
       "fetched_posts": 25,
       "coverage_from": "2026-12-10T12:07:46+00:00",
       "coverage_to": "2026-12-26T14:41:59+00:00",
@@ -73,9 +73,9 @@
     {
       "name": "公式Discord",
       "status": "取得成功・公式転送分のみ",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
-      "last_success": "2026-12-26T15:46:02.287544+00:00",
+      "last_success": "2026-12-26T16:01:22.981554+00:00",
       "fetched_posts": 9,
       "api_fetch_ok": true,
       "relay_messages_scanned": 35,
@@ -100,9 +100,9 @@
     {
       "name": "公式Twitch",
       "status": "配信情報取得成功（ライブ配信中）・映像/チャット未確認",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
-      "last_success": "2026-12-26T15:46:02.287544+00:00",
+      "last_success": "2026-12-26T16:01:22.981554+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "api_fetch_ok": true,
@@ -119,16 +119,16 @@
     {
       "name": "公式サイト",
       "status": "取得失敗 (HTTP 403)",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公認ストリーマー",
       "status": "一部取得・アカウント/VOD範囲未確認（公式イベント関連）・映像/チャット未確認",
-      "checked": "2026-12-26T15:46:02.287544+00:00",
+      "checked": "2026-12-26T16:01:22.981554+00:00",
       "count": 0,
-      "last_success": "2026-12-26T15:46:02.287544+00:00",
+      "last_success": "2026-12-26T16:01:22.981554+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "watchlist_size": 12,
@@ -141,9 +141,11 @@
           "source": "https://t.me/escapefromtarkovEN/6971",
           "basis": "公式告知で配信URLを案内",
           "status": "取得成功",
-          "stream_live": false,
-          "tarkov_live": false,
-          "vod_metadata_count": 3,
+          "stream_live": true,
+          "tarkov_live": true,
+          "stream_title": "checking out the new battle passes",
+          "stream_started_at": "2026-12-26T15:50:21Z",
+          "vod_metadata_count": 4,
           "vod_metadata_complete": true
         },
         {
@@ -176,7 +178,7 @@
           "status": "取得成功",
           "stream_live": true,
           "tarkov_live": true,
-          "stream_title": "SEASON 2 TARKOV | FINALLY GOT MY STREAMER ITEM | @cloakzy @theburntpeanut",
+          "stream_title": "I GOT A STREAMER ITEM ! SEASON 2 TARKOV | FINALLY GOT MY STREAMER ITEM | @cloakzy @theburntpeanut",
           "stream_started_at": "2026-12-26T14:13:33Z",
           "vod_metadata_count": 3,
           "vod_metadata_complete": true
@@ -252,7 +254,7 @@
           "tarkov_live": true,
           "stream_title": "S2 HERE! PC !GIVEAWAY AND LIMITED EDITION !MOUSEPAD ! HUGE MONTH LONG STREAM!",
           "stream_started_at": "2026-12-26T06:26:18Z",
-          "vod_metadata_count": 2,
+          "vod_metadata_count": 3,
           "vod_metadata_complete": false
         },
         {
@@ -281,8 +283,8 @@
         }
       ],
       "channel_count": 12,
-      "live_count": 6,
-      "tarkov_live_count": 6,
+      "live_count": 7,
+      "tarkov_live_count": 7,
       "metadata_window_complete": false,
       "candidate_count": 0,
       "unreviewed_candidate_urls": []
