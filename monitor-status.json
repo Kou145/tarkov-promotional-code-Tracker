@@ -3,37 +3,37 @@
     {
       "name": "Nikita公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "タルコフ公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "BSG公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "Arena公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公式Telegram",
       "status": "取得成功",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
-      "last_success": "2026-12-26T16:26:03.760661+00:00",
+      "last_success": "2026-12-26T16:41:01.390197+00:00",
       "fetched_posts": 29,
       "coverage_from": "2026-12-23T16:21:19+00:00",
       "coverage_to": "2026-12-26T16:20:28+00:00",
@@ -45,9 +45,9 @@
     {
       "name": "公式Telegram ロシア語",
       "status": "取得成功",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
-      "last_success": "2026-12-26T16:26:03.760661+00:00",
+      "last_success": "2026-12-26T16:41:01.390197+00:00",
       "fetched_posts": 23,
       "coverage_from": "2026-12-23T14:00:01+00:00",
       "coverage_to": "2026-12-26T16:20:24+00:00",
@@ -59,9 +59,9 @@
     {
       "name": "Arena公式Telegram",
       "status": "取得成功",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
-      "last_success": "2026-12-26T16:26:03.760661+00:00",
+      "last_success": "2026-12-26T16:41:01.390197+00:00",
       "fetched_posts": 25,
       "coverage_from": "2026-12-10T12:07:46+00:00",
       "coverage_to": "2026-12-26T14:41:59+00:00",
@@ -73,15 +73,19 @@
     {
       "name": "公式Discord",
       "status": "取得成功・公式転送分のみ",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
-      "last_success": "2026-12-26T16:26:03.760661+00:00",
-      "fetched_posts": 9,
+      "last_success": "2026-12-26T16:41:01.390197+00:00",
+      "fetched_posts": 13,
       "api_fetch_ok": true,
-      "relay_messages_scanned": 35,
+      "relay_messages_scanned": 39,
       "relay_scan_complete": true,
       "text_window_complete": false,
       "unreviewed_candidate_urls": [
+        "https://discord.com/channels/521608697764380694/521645013277474826/1586368036821012604",
+        "https://discord.com/channels/521608697764380694/521645013277474826/1586379978755280986",
+        "https://discord.com/channels/521608697764380694/521645013277474826/1586380573079773198",
+        "https://discord.com/channels/521608697764380694/521645013277474826/1586381576390840443",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586360860841083042",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586337986935787613",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586323351368896562",
@@ -92,17 +96,17 @@
         "https://discord.com/channels/521608697764380694/521645013277474826/1586050947447132281",
         "https://discord.com/channels/521608697764380694/521645013277474826/1585688743514341570"
       ],
-      "candidate_count": 9,
-      "media_only_posts": 9,
+      "candidate_count": 13,
+      "media_only_posts": 13,
       "coverage_from": "2026-12-24T16:00:57.126000+00:00",
-      "coverage_to": "2026-12-26T12:31:42.384000+00:00"
+      "coverage_to": "2026-12-26T13:54:01.356000+00:00"
     },
     {
       "name": "公式Twitch",
       "status": "配信情報取得成功（オフライン）・映像/チャット未確認",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
-      "last_success": "2026-12-26T16:26:03.760661+00:00",
+      "last_success": "2026-12-26T16:41:01.390197+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "api_fetch_ok": true,
@@ -117,16 +121,16 @@
     {
       "name": "公式サイト",
       "status": "取得失敗 (HTTP 403)",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公認ストリーマー",
       "status": "一部取得・アカウント/VOD範囲未確認（公式イベント関連）・映像/チャット未確認",
-      "checked": "2026-12-26T16:26:03.760661+00:00",
+      "checked": "2026-12-26T16:41:01.390197+00:00",
       "count": 0,
-      "last_success": "2026-12-26T16:26:03.760661+00:00",
+      "last_success": "2026-12-26T16:41:01.390197+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "watchlist_size": 12,
@@ -236,11 +240,13 @@
           "url": "https://www.twitch.tv/shroud",
           "source": "https://t.me/escapefromtarkovEN/6777",
           "basis": "公式イベント参加名掲載・Twitchアカウント名照合",
-          "status": "取得成功",
-          "stream_live": false,
-          "tarkov_live": false,
-          "vod_metadata_count": 0,
-          "vod_metadata_complete": true
+          "status": "一部取得・VOD範囲未確認",
+          "stream_live": true,
+          "tarkov_live": true,
+          "stream_title": "HAPPY HOLIDAYS!! I NEED A FPS IN MY LIFE SO HERE WE ARE !!",
+          "stream_started_at": "2026-12-26T16:37:09Z",
+          "vod_metadata_count": 1,
+          "vod_metadata_complete": false
         },
         {
           "login": "pestily",
@@ -281,8 +287,8 @@
         }
       ],
       "channel_count": 12,
-      "live_count": 7,
-      "tarkov_live_count": 7,
+      "live_count": 8,
+      "tarkov_live_count": 8,
       "metadata_window_complete": false,
       "candidate_count": 0,
       "unreviewed_candidate_urls": []
