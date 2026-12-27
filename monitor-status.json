@@ -3,37 +3,37 @@
     {
       "name": "Nikita公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "タルコフ公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "BSG公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "Arena公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公式Telegram",
       "status": "取得成功",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
-      "last_success": "2026-12-27T14:31:02.714453+00:00",
+      "last_success": "2026-12-27T14:46:04.125191+00:00",
       "fetched_posts": 35,
       "coverage_from": "2026-12-23T16:21:19+00:00",
       "coverage_to": "2026-12-27T13:00:59+00:00",
@@ -45,9 +45,9 @@
     {
       "name": "公式Telegram ロシア語",
       "status": "取得成功",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
-      "last_success": "2026-12-27T14:31:02.714453+00:00",
+      "last_success": "2026-12-27T14:46:04.125191+00:00",
       "fetched_posts": 27,
       "coverage_from": "2026-12-23T14:00:01+00:00",
       "coverage_to": "2026-12-27T13:00:54+00:00",
@@ -59,9 +59,9 @@
     {
       "name": "Arena公式Telegram",
       "status": "取得成功",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
-      "last_success": "2026-12-27T14:31:02.714453+00:00",
+      "last_success": "2026-12-27T14:46:04.125191+00:00",
       "fetched_posts": 25,
       "coverage_from": "2026-12-14T19:08:56+00:00",
       "coverage_to": "2026-12-27T12:20:34+00:00",
@@ -73,9 +73,9 @@
     {
       "name": "公式Discord",
       "status": "取得成功・公式転送分のみ",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
-      "last_success": "2026-12-27T14:31:02.714453+00:00",
+      "last_success": "2026-12-27T14:46:04.125191+00:00",
       "fetched_posts": 24,
       "api_fetch_ok": true,
       "relay_messages_scanned": 51,
@@ -111,9 +111,9 @@
     {
       "name": "公式Twitch",
       "status": "配信情報取得成功（オフライン）・映像/チャット未確認",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
-      "last_success": "2026-12-27T14:31:02.714453+00:00",
+      "last_success": "2026-12-27T14:46:04.125191+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "api_fetch_ok": true,
@@ -127,16 +127,16 @@
     {
       "name": "公式サイト",
       "status": "取得失敗 (HTTP 403)",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公認ストリーマー",
       "status": "一部取得・アカウント/VOD範囲未確認（公式イベント関連）・映像/チャット未確認",
-      "checked": "2026-12-27T14:31:02.714453+00:00",
+      "checked": "2026-12-27T14:46:04.125191+00:00",
       "count": 0,
-      "last_success": "2026-12-27T14:31:02.714453+00:00",
+      "last_success": "2026-12-27T14:46:04.125191+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "watchlist_size": 12,
@@ -232,7 +232,7 @@
           "status": "取得成功",
           "stream_live": true,
           "tarkov_live": true,
-          "stream_title": "PAID + FREE [DROPS AT 10AM EST] SEASON 2 IS HERE | !STARFORGE !MONSTER | LVNDMARK_tv On Socials @starforgesystems",
+          "stream_title": "[PAID + FREE DROPS IN 15 MIN] SEASON 2 IS HERE | !STARFORGE !MONSTER | LVNDMARK_tv On Socials @starforgesystems",
           "stream_started_at": "2026-12-27T13:12:08Z",
           "vod_metadata_count": 4,
           "vod_metadata_complete": true
@@ -280,7 +280,7 @@
           "status": "一部取得・VOD範囲未確認",
           "stream_live": true,
           "tarkov_live": true,
-          "stream_title": "[DROPS SOON] Season 2 Wipe Day 2 | tigz.tv | !codes - !modifiers",
+          "stream_title": "[✅DROPS✅] Season 2 Wipe Day 2 | tigz.tv | !codes - !modifiers",
           "stream_started_at": "2026-12-27T10:21:20Z",
           "vod_metadata_count": 10,
           "vod_metadata_complete": false
