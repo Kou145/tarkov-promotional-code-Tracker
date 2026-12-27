@@ -168,6 +168,21 @@
       "valid": "未確認",
       "updated": "2026-12-14",
       "source": "https://gaming-st.com/pc-games/tarkov-promo-code-list-2026-11/"
+    },
+    {
+      "code": "INSIDERGAMING",
+      "modes": [
+        "PvE",
+        "PvP",
+        "PvPs"
+      ],
+      "reward": "Benelli M3 Super 90、UNTARヘルメット・防弾ベスト、12/70 Express弾、ComTac 2、チェストリグ、バックパック、7発マガジン、保護眼鏡、バラクラバ",
+      "limited": false,
+      "issued": "2026-12-26",
+      "expiry": "",
+      "valid": "未確認",
+      "updated": "2026-12-27",
+      "source": "https://insider-gaming.com/head-start-tarkov-season-2-our-promo-code/"
     }
   ]
 }
