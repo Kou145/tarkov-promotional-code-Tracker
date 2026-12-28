@@ -3,35 +3,35 @@
     {
       "name": "Nikita公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "タルコフ公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "BSG公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "Arena公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公式Telegram",
       "status": "一部取得・72時間分の範囲未確認",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
       "last_success": "2026-12-27T14:57:21.084000+00:00",
       "fetched_posts": 36,
@@ -45,9 +45,9 @@
     {
       "name": "公式Telegram ロシア語",
       "status": "取得成功",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
-      "last_success": "2026-12-28T14:09:22.399327+00:00",
+      "last_success": "2026-12-28T14:21:22.755838+00:00",
       "fetched_posts": 42,
       "coverage_from": "2026-12-13T21:28:41+00:00",
       "coverage_to": "2026-12-28T14:00:58+00:00",
@@ -59,9 +59,9 @@
     {
       "name": "Arena公式Telegram",
       "status": "取得成功",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
-      "last_success": "2026-12-28T14:09:22.399327+00:00",
+      "last_success": "2026-12-28T14:21:22.755838+00:00",
       "fetched_posts": 25,
       "coverage_from": "2026-12-14T19:08:56+00:00",
       "coverage_to": "2026-12-27T12:20:34+00:00",
@@ -73,15 +73,16 @@
     {
       "name": "公式Discord",
       "status": "取得成功・公式転送分のみ",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
-      "last_success": "2026-12-28T14:09:22.399327+00:00",
-      "fetched_posts": 26,
+      "last_success": "2026-12-28T14:21:22.755838+00:00",
+      "fetched_posts": 27,
       "api_fetch_ok": true,
-      "relay_messages_scanned": 54,
+      "relay_messages_scanned": 55,
       "relay_scan_complete": true,
       "text_window_complete": false,
       "unreviewed_candidate_urls": [
+        "https://discord.com/channels/521608697764380694/521645013277474826/1587048095806394418",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586784521096003754",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586710365553692792",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586730590122803202",
@@ -100,20 +101,19 @@
         "https://discord.com/channels/521608697764380694/521645013277474826/1586380573079773198",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586381576390840443",
         "https://discord.com/channels/521608697764380694/521645013277474826/1586360860841083042",
-        "https://discord.com/channels/521608697764380694/521645013277474826/1586337986935787613",
-        "https://discord.com/channels/521608697764380694/521645013277474826/1586323351368896562"
+        "https://discord.com/channels/521608697764380694/521645013277474826/1586337986935787613"
       ],
-      "candidate_count": 25,
-      "media_only_posts": 25,
+      "candidate_count": 26,
+      "media_only_posts": 26,
       "coverage_from": "2026-12-25T16:00:13.273000+00:00",
-      "coverage_to": "2026-12-27T16:35:10.860000+00:00"
+      "coverage_to": "2026-12-28T10:02:31.968000+00:00"
     },
     {
       "name": "公式Twitch",
       "status": "配信情報取得成功（オフライン）・映像/チャット未確認",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
-      "last_success": "2026-12-28T14:09:22.399327+00:00",
+      "last_success": "2026-12-28T14:21:22.755838+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "api_fetch_ok": true,
@@ -128,16 +128,16 @@
     {
       "name": "公式サイト",
       "status": "取得失敗 (HTTP 403)",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公認ストリーマー",
       "status": "一部取得・アカウント/VOD範囲未確認（公式イベント関連）・映像/チャット未確認",
-      "checked": "2026-12-28T14:09:22.399327+00:00",
+      "checked": "2026-12-28T14:21:22.755838+00:00",
       "count": 0,
-      "last_success": "2026-12-28T14:09:22.399327+00:00",
+      "last_success": "2026-12-28T14:21:22.755838+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "watchlist_size": 12,
