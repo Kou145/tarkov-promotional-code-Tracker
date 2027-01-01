@@ -3,37 +3,37 @@
     {
       "name": "Nikita公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "タルコフ公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "BSG公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "Arena公式X",
       "status": "トークン設定済み・有料API停止中",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公式Telegram",
       "status": "取得成功",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
-      "last_success": "2027-01-01T14:40:40.295649+00:00",
+      "last_success": "2027-01-01T14:50:59.661518+00:00",
       "fetched_posts": 20,
       "coverage_from": "2026-12-27T11:40:49+00:00",
       "coverage_to": "2026-12-31T21:01:13+00:00",
@@ -45,9 +45,9 @@
     {
       "name": "公式Telegram ロシア語",
       "status": "取得成功",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
-      "last_success": "2027-01-01T14:40:40.295649+00:00",
+      "last_success": "2027-01-01T14:50:59.661518+00:00",
       "fetched_posts": 20,
       "coverage_from": "2026-12-26T16:20:24+00:00",
       "coverage_to": "2026-12-31T21:01:02+00:00",
@@ -59,9 +59,9 @@
     {
       "name": "Arena公式Telegram",
       "status": "取得成功",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
-      "last_success": "2027-01-01T14:40:40.295649+00:00",
+      "last_success": "2027-01-01T14:50:59.661518+00:00",
       "fetched_posts": 11,
       "coverage_from": "2026-12-26T14:06:16+00:00",
       "coverage_to": "2026-12-31T21:03:05+00:00",
@@ -73,9 +73,9 @@
     {
       "name": "公式Discord",
       "status": "取得成功・公式転送分のみ",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
-      "last_success": "2027-01-01T14:40:40.295649+00:00",
+      "last_success": "2027-01-01T14:50:59.661518+00:00",
       "fetched_posts": 9,
       "api_fetch_ok": true,
       "relay_messages_scanned": 69,
@@ -99,34 +99,36 @@
     },
     {
       "name": "公式Twitch",
-      "status": "配信情報取得成功（オフライン）・映像/チャット未確認",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "status": "配信情報取得成功（ライブ配信中）・映像/チャット未確認",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
-      "last_success": "2027-01-01T14:40:40.295649+00:00",
+      "last_success": "2027-01-01T14:50:59.661518+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "api_fetch_ok": true,
-      "stream_live": false,
+      "stream_live": true,
       "stream_url": "https://www.twitch.tv/battlestategames",
+      "stream_title": "Winter Twitch Drops | Day 6",
+      "stream_started_at": "2027-01-01T14:46:08Z",
       "vod_metadata_count": 3,
       "metadata_window_complete": true,
-      "latest_vod_published_at": "2026-12-31T14:45:55+00:00",
+      "latest_vod_published_at": "2027-01-01T14:46:13+00:00",
       "candidate_count": 0,
       "unreviewed_candidate_urls": []
     },
     {
       "name": "公式サイト",
       "status": "取得失敗 (HTTP 403)",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
       "last_success": null
     },
     {
       "name": "公認ストリーマー",
       "status": "一部取得・アカウント/VOD範囲未確認（公式イベント関連）・映像/チャット未確認",
-      "checked": "2027-01-01T14:40:40.295649+00:00",
+      "checked": "2027-01-01T14:50:59.661518+00:00",
       "count": 0,
-      "last_success": "2027-01-01T14:40:40.295649+00:00",
+      "last_success": "2027-01-01T14:50:59.661518+00:00",
       "video_content_checked": false,
       "chat_checked": false,
       "watchlist_size": 12,
@@ -154,7 +156,7 @@
           "tarkov_live": true,
           "stream_title": "[24/7 EXTRA Drops] New Year Twitch Drops - Day 6 | !charity | !giveaway",
           "stream_started_at": "2026-12-31T14:51:19Z",
-          "vod_metadata_count": 3,
+          "vod_metadata_count": 2,
           "vod_metadata_complete": true
         },
         {
@@ -222,7 +224,7 @@
           "status": "取得成功",
           "stream_live": false,
           "tarkov_live": false,
-          "vod_metadata_count": 3,
+          "vod_metadata_count": 2,
           "vod_metadata_complete": true
         },
         {
